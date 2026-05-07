@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html# -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musafa Perfumes – Your Everyday Luxury Scent</title>
+<link href="style.css" rel="stylesheet">
+<link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="">
+  <a class="logo" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;home&#39;)">
+    <span class="logo-text">Musafa</span>
+    <span class="logo-flower">🌸</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;home&#39;)" id="nav-home" class="active">Home</a></li>
+    <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;shop&#39;)" id="nav-shop" class="">Shop</a></li>
+    <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;about&#39;)" id="nav-about" class="">About</a></li>
+    <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;contact&#39;)" id="nav-contact" class="">Contact</a></li>
+  </ul>
+  <div class="nav-icons">
+    <button class="nav-icon" onclick="navigate(&#39;shop&#39;)">🔍</button>
+    <button class="nav-icon" onclick="navigate(&#39;cart&#39;)" style="position:relative">
+      🛒
+      <span class="cart-badge" id="cart-count">0</span>
+    </button>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;home&#39;);toggleMenu()">Home</a>
+  <a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;shop&#39;);toggleMenu()">Shop</a>
+  <a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;about&#39;);toggleMenu()">About</a>
+  <a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;contact&#39;);toggleMenu()">Contact</a>
+  <a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;cart&#39;);toggleMenu()">Cart 🛒</a>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Your cart is empty 🌸</div>
+
+<!-- ============ HOME PAGE ============ -->
+<div class="page active" id="page-home">
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">✨ New Collection 2024</span>
+      <h1>Discover Your<br><span>Signature Scent</span></h1>
+      <p class="hero-sub">Smell Cute, Feel Confident 💕<br>Luxury fragrances crafted to make you feel beautiful every day.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="navigate(&#39;shop&#39;)">Shop Now</button>
+        <button class="btn-outline" onclick="navigate(&#39;about&#39;)">Our Story</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <div class="hero-flowers">
+        <span class="flower">🌸</span>
+        <span class="flower">🌺</span>
+        <span class="flower">💐</span>
+        <span class="flower">🌷</span>
+      </div>
+      <div class="hero-bottle">
+        <div class="hero-bottle-inner">
+          <div class="hero-bottle-name">Musafa</div>
+          <div class="hero-bottle-sub">Eau de Parfum</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="features-strip">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">🌿</div>
+        <div><strong>Premium Quality</strong><span>Luxury Ingredients</span></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">⏰</div>
+        <div><strong>Long Lasting</strong><span>All Day Freshness</span></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🐰</div>
+        <div><strong>Cruelty Free</strong><span>Not Tested on Animals</span></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🚚</div>
+        <div><strong>Free Delivery</strong><span>On orders over $50</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-tag">✨ Our Collection</div>
+      <h2 class="section-title">Featured Perfumes</h2>
+      <p class="section-sub">Handpicked fragrances just for you</p>
+    </div>
+    <div class="products-grid" id="home-products"><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#fce4ea">
+        <span style="color:#c4526a">Pink Dream</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(1,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Pink Dream</div>
+      <div class="product-sub">Floral · 50ml</div>
+      <div class="product-price">$29.99<s>$39.99</s></div>
+      <button class="add-cart" onclick="addToCart(1)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#f5e4f0">
+        <span style="color:#9b5a80">Soft Bloom</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(2,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Soft Bloom</div>
+      <div class="product-sub">Sweet · 30ml</div>
+      <div class="product-price">$34.99</div>
+      <button class="add-cart" onclick="addToCart(2)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#e4eef9">
+        <span style="color:#4a7ab5">Love Mist</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(3,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Love Mist</div>
+      <div class="product-sub">Fresh · 75ml</div>
+      <div class="product-price">$27.99<s>$35.00</s></div>
+      <button class="add-cart" onclick="addToCart(3)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#fef4e4">
+        <span style="color:#b8832a">Vanilla Kiss</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(4,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Vanilla Kiss</div>
+      <div class="product-sub">Sweet · 50ml</div>
+      <div class="product-price">$32.99</div>
+      <button class="add-cart" onclick="addToCart(4)">Add to Cart</button>
+    </div>
+  </div></div>
+  </section>
+
+  <div class="newsletter">
+    <div class="newsletter-text">
+      <h3>Subscribe for Offers 🌸</h3>
+      <p>Join our newsletter and get exclusive discounts and updates!</p>
+    </div>
+    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+      <input type="email" placeholder="Enter your email..." required="">
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-text">Musafa 🌸</div>
+        <p>Your Everyday Luxury Scent ✨<br>We create fragrances that make you feel beautiful every day.</p>
+        <div class="social-links" style="margin-top:1rem">
+          <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">ig</a>
+          <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">fb</a>
+          <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">tk</a>
+          <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">pi</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;home&#39;)">Home</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;shop&#39;)">Shop</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;about&#39;)">About</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;contact&#39;)">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">Shipping &amp; Delivery</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">Returns</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">FAQ</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">Track Order</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Musafa Perfumes. All Rights Reserved. Made with 💕</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============ SHOP PAGE ============ -->
+<div class="page" id="page-shop">
+  <div class="shop-hero">
+    <h2 style="font-family:&#39;Playfair Display&#39;,serif;font-size:2rem;color:var(--text-dark)">Shop Our Collection</h2>
+    <p class="breadcrumb"><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="navigate(&#39;home&#39;)">Home</a> / Shop</p>
+  </div>
+  <div class="shop-layout">
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-title">Categories</div>
+        <ul class="category-list">
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" class="active" onclick="filterCat(&#39;all&#39;,this)">All</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="filterCat(&#39;floral&#39;,this)" class="">Floral</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="filterCat(&#39;sweet&#39;,this)" class="">Sweet</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="filterCat(&#39;luxury&#39;,this)" class="">Luxury</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="filterCat(&#39;fresh&#39;,this)" class="">Fresh</a></li>
+          <li><a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" onclick="filterCat(&#39;warm&#39;,this)" class="">Warm &amp; Spicy</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-card">
+        <div class="sidebar-title">Price Range</div>
+        <input type="range" class="price-range" min="0" max="100" value="100" id="price-slider" oninput="updatePrice(this.value)">
+        <div class="price-labels"><span>$0</span><span id="price-val">$92</span></div>
+        <button class="apply-btn" onclick="applyFilter()">Apply Filter</button>
+      </div>
+    </aside>
+    <div>
+      <div class="shop-header">
+        <div class="search-bar">
+          <span>🔍</span>
+          <input type="text" placeholder="Search perfumes..." id="shop-search" oninput="searchProducts(this.value)">
+        </div>
+        <select class="sort-select" onchange="sortProducts(this.value)">
+          <option value="default">All Categories</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+      <div class="products-grid" id="shop-products"><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#e8d8f0">
+        <span style="color:#6a3a8a">Midnight Rose</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(7,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Midnight Rose</div>
+      <div class="product-sub">Warm &amp; Spicy · 50ml</div>
+      <div class="product-price">$38.99<s>$48.00</s></div>
+      <button class="add-cart" onclick="addToCart(7)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#fdf0d8">
+        <span style="color:#a07020">Golden Aura</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(6,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Golden Aura</div>
+      <div class="product-sub">Luxury · 100ml</div>
+      <div class="product-price">$35.99</div>
+      <button class="add-cart" onclick="addToCart(6)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#f5e4f0">
+        <span style="color:#9b5a80">Soft Bloom</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(2,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Soft Bloom</div>
+      <div class="product-sub">Sweet · 30ml</div>
+      <div class="product-price">$34.99</div>
+      <button class="add-cart" onclick="addToCart(2)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#fef4e4">
+        <span style="color:#b8832a">Vanilla Kiss</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(4,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Vanilla Kiss</div>
+      <div class="product-sub">Sweet · 50ml</div>
+      <div class="product-price">$32.99</div>
+      <button class="add-cart" onclick="addToCart(4)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#ffe0e8">
+        <span style="color:#c4526a">Rose Whisper</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(5,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Rose Whisper</div>
+      <div class="product-sub">Floral · 30ml</div>
+      <div class="product-price">$31.99<s>$40.00</s></div>
+      <button class="add-cart" onclick="addToCart(5)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#fce4ea">
+        <span style="color:#c4526a">Pink Dream</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(1,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Pink Dream</div>
+      <div class="product-sub">Floral · 50ml</div>
+      <div class="product-price">$29.99<s>$39.99</s></div>
+      <button class="add-cart" onclick="addToCart(1)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#e4eef9">
+        <span style="color:#4a7ab5">Love Mist</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(3,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Love Mist</div>
+      <div class="product-sub">Fresh · 75ml</div>
+      <div class="product-price">$27.99<s>$35.00</s></div>
+      <button class="add-cart" onclick="addToCart(3)">Add to Cart</button>
+    </div>
+  </div><div class="product-card" onclick="void(0)">
+    <div class="product-img">
+      <div class="product-bottle" style="background:#ffe4e4">
+        <span style="color:#c43a3a">Cherry Bloom</span>
+      </div>
+      <button class="wishlist-btn " onclick="toggleLike(8,this)" aria-label="Wishlist">
+        🤍
+      </button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Cherry Bloom</div>
+      <div class="product-sub">Sweet · 75ml</div>
+      <div class="product-price">$26.99</div>
+      <button class="add-cart" onclick="addToCart(8)">Add to Cart</button>
+    </div>
+  </div></div>
+    </div>
+  </div>
+  <footer style="margin-top:2rem">
+    <div class="footer-bottom"><p>© 2024 Musafa Perfumes. All Rights Reserved. 💕</p></div>
+  </footer>
+</div>
+
+<!-- ============ ABOUT PAGE ============ -->
+<div class="page" id="page-about">
+  <div class="about-hero">
+    <div class="about-hero-inner">
+      <div class="about-text">
+        <span style="font-size:0.78rem;font-weight:600;color:var(--pink);letter-spacing:2px;text-transform:uppercase">Our Story 🌸</span>
+        <h2 style="margin-top:0.5rem">Musafa is more than just a perfume brand.</h2>
+        <p>It's a feeling, a memory, a signature of your personality. We believe every scent has a story and every girl deserves to feel confident, beautiful and unique.</p>
+        <p>To create luxurious, high-quality fragrances that bring happiness and confidence to every moment of your life.</p>
+        <button class="btn-primary" style="margin-top:1rem" onclick="navigate(&#39;shop&#39;)">Shop Collection</button>
+      </div>
+      <div class="about-img-box">
+        <div style="text-align:center">
+          <div style="font-family:&#39;Playfair Display&#39;,serif;font-size:2rem;color:var(--pink-dark);font-weight:700">Musafa</div>
+          <div style="font-size:0.75rem;color:var(--text-light);letter-spacing:2px;text-transform:uppercase;margin-top:6px">Eau de Parfum</div>
+          <div style="font-size:3rem;margin-top:12px">🌸</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-stats">
+    <div class="stat-card"><div class="stat-num">500+</div><div class="stat-label">Happy Customers</div></div>
+    <div class="stat-card"><div class="stat-num">25+</div><div class="stat-label">Unique Fragrances</div></div>
+    <div class="stat-card"><div class="stat-num">5★</div><div class="stat-label">Average Rating</div></div>
+    <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Years of Luxury</div></div>
+  </div>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">Our Promise to You</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem">
+      <div style="background:var(--pink-pale);padding:2rem;border-radius:var(--radius);text-align:center">
+        <div style="font-size:2.5rem;margin-bottom:1rem">🌿</div>
+        <h4 style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.1rem;margin-bottom:0.5rem">Premium Ingredients</h4>
+        <p style="font-size:0.85rem;color:var(--text-light);line-height:1.6">Finest quality components sourced from around the world</p>
+      </div>
+      <div style="background:var(--purple-light);padding:2rem;border-radius:var(--radius);text-align:center">
+        <div style="font-size:2.5rem;margin-bottom:1rem">⏰</div>
+        <h4 style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.1rem;margin-bottom:0.5rem">Long Lasting</h4>
+        <p style="font-size:0.85rem;color:var(--text-light);line-height:1.6">Fragrance that stays with you throughout the day</p>
+      </div>
+      <div style="background:var(--pink-pale);padding:2rem;border-radius:var(--radius);text-align:center">
+        <div style="font-size:2.5rem;margin-bottom:1rem">💕</div>
+        <h4 style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.1rem;margin-bottom:0.5rem">Made with Love</h4>
+        <p style="font-size:0.85rem;color:var(--text-light);line-height:1.6">For beautiful you — every bottle is crafted with care</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-bottom"><p>© 2024 Musafa Perfumes. All Rights Reserved. 💕</p></div>
+  </footer>
+</div>
+
+<!-- ============ CONTACT PAGE ============ -->
+<div class="page" id="page-contact">
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h2>Get in Touch 🌸</h2>
+      <p>We'd love to hear from you!<br>Feel free to reach out anytime.</p>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div><strong>Email</strong><span>hello@musafaperfumes.com</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div><strong>Phone</strong><span>+123 456 7890</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div><strong>Address</strong><span>123 Blossom Street,<br>Perfume City, PK</span></div>
+      </div>
+      <div class="social-links" style="margin-top:1.5rem">
+        <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">ig</a>
+        <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">fb</a>
+        <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">tk</a>
+        <a class="social-link" href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#">pi</a>
+      </div>
+      <div style="margin-top:2rem;background:var(--pink-pale);padding:1.5rem;border-radius:var(--radius);height:180px;display:flex;align-items:center;justify-content:center;color:var(--text-light);font-size:0.85rem;text-align:center">
+        🗺️<br>123 Blossom Street<br>Perfume City
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3 style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.3rem;color:var(--text-dark);margin-bottom:1.5rem">Send a Message</h3>
+      <form onsubmit="sendMessage(event)">
+        <div class="form-row">
+          <div class="form-group"><label>Your Name</label><input type="text" placeholder="Sara Khan" required=""></div>
+          <div class="form-group"><label>Your Email</label><input type="email" placeholder="sara@example.com" required=""></div>
+        </div>
+        <div class="form-group"><label>Subject</label><input type="text" placeholder="About my order..."></div>
+        <div class="form-group"><label>Your Message</label><textarea placeholder="Write your message here..."></textarea></div>
+        <button type="submit" class="btn-primary" style="width:100%">Send Message 💌</button>
+      </form>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-bottom"><p>© 2024 Musafa Perfumes. All Rights Reserved. 💕</p></div>
+  </footer>
+</div>
+
+<!-- ============ CART PAGE ============ -->
+<div class="page" id="page-cart">
+  <div class="cart-layout">
+    <div>
+      <h2 style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.6rem;color:var(--text-dark);margin-bottom:1.5rem">Your Cart 🛒</h2>
+      <div class="cart-table" id="cart-container"><div class="empty-cart"><div style="font-size:3rem">🛒</div><h3>Your cart is empty</h3><p style="font-size:0.85rem;margin-top:0.5rem">Add some beautiful perfumes!</p></div></div>
+      <a href="file:///C:/Users/Tajirs/Documents/my%20cv/musafa%20perfume.html#" class="back-link" onclick="navigate(&#39;shop&#39;)">← Continue Shopping</a>
+    </div>
+    <div class="cart-summary">
+      <h3>Order Summary</h3>
+      <div class="summary-row"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span>$5.00</span></div>
+      <div class="summary-row"><span>Discount</span><span id="discount">–$0.00</span></div>
+      <div class="summary-row total"><span>Total</span><span id="total-price">$5.00</span></div>
+      <button class="btn-primary" style="width:100%;margin-top:1rem;text-align:center" onclick="checkout()">Checkout ✨</button>
+      <div style="text-align:center;margin-top:1rem;font-size:0.78rem;color:var(--text-light)">🔒 Secure Checkout · Free returns</div>
+    </div>
+  </div>
+  <footer style="margin-top:2rem">
+    <div class="footer-bottom"><p>© 2024 Musafa Perfumes. All Rights Reserved. 💕</p></div>
+  </footer>
+</div>
+
+</body></html>
